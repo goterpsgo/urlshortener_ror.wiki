@@ -34,3 +34,5 @@ _NOTE: any commands in parentheses are optional_
 [http://railsapps.github.io/installrubyonrails-ubuntu.html](http://railsapps.github.io/installrubyonrails-ubuntu.html)
 
 [https://stackoverflow.com/a/44557636/6554056](https://stackoverflow.com/a/44557636/6554056)
+
+[https://guides.rubyonrails.org/command_line.html#creating-a-rails-app](https://guides.rubyonrails.org/command_line.html#creating-a-rails-app)
