@@ -28,3 +28,9 @@ _NOTE: any commands in parentheses are optional_
 (`rails -v`)                               # check rails was installed correctly
 
 (`rails about`)
+
+# Additional resources
+
+[http://railsapps.github.io/installrubyonrails-ubuntu.html](http://railsapps.github.io/installrubyonrails-ubuntu.html)
+
+[https://stackoverflow.com/a/44557636/6554056](https://stackoverflow.com/a/44557636/6554056)
